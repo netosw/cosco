@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@theme {
+  --font-satoshi: 'Satoshi', sans-serif;
+}
+
+@layer base {
+  body {
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #8A99AF;
+    background-color: #F1F5F9;
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-satoshi);
+  }
+}
+
+:root {
+  font-family: 'Satoshi', sans-serif;
+}
